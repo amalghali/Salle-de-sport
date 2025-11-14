@@ -4166,40 +4166,6 @@ Premium</property>
 		  </child>
 
 		  <child>
-		    <widget class="GtkButton" id="button95">
-		      <property name="width_request">74</property>
-		      <property name="height_request">29</property>
-		      <property name="visible">True</property>
-		      <property name="can_focus">True</property>
-		      <property name="label" translatable="yes">Afficher</property>
-		      <property name="use_underline">True</property>
-		      <property name="relief">GTK_RELIEF_NORMAL</property>
-		      <property name="focus_on_click">True</property>
-		    </widget>
-		    <packing>
-		      <property name="x">624</property>
-		      <property name="y">160</property>
-		    </packing>
-		  </child>
-
-		  <child>
-		    <widget class="GtkButton" id="button83">
-		      <property name="width_request">144</property>
-		      <property name="height_request">32</property>
-		      <property name="visible">True</property>
-		      <property name="can_focus">True</property>
-		      <property name="label" translatable="yes">Actualiser la liste</property>
-		      <property name="use_underline">True</property>
-		      <property name="relief">GTK_RELIEF_NORMAL</property>
-		      <property name="focus_on_click">True</property>
-		    </widget>
-		    <packing>
-		      <property name="x">712</property>
-		      <property name="y">160</property>
-		    </packing>
-		  </child>
-
-		  <child>
 		    <widget class="GtkFixed" id="fixed131">
 		      <property name="width_request">1032</property>
 		      <property name="height_request">592</property>
@@ -4851,6 +4817,23 @@ Premium</property>
 		      <property name="y">24</property>
 		    </packing>
 		  </child>
+
+		  <child>
+		    <widget class="GtkButton" id="button83">
+		      <property name="width_request">144</property>
+		      <property name="height_request">32</property>
+		      <property name="visible">True</property>
+		      <property name="can_focus">True</property>
+		      <property name="label" translatable="yes">Actualiser la liste</property>
+		      <property name="use_underline">True</property>
+		      <property name="relief">GTK_RELIEF_NORMAL</property>
+		      <property name="focus_on_click">True</property>
+		    </widget>
+		    <packing>
+		      <property name="x">608</property>
+		      <property name="y">144</property>
+		    </packing>
+		  </child>
 		</widget>
 		<packing>
 		  <property name="tab_expand">False</property>
@@ -5031,8 +5014,8 @@ Premium</property>
 
 	  <child>
 	    <widget class="GtkNotebook" id="notebook4">
-	      <property name="width_request">976</property>
-	      <property name="height_request">784</property>
+	      <property name="width_request">1560</property>
+	      <property name="height_request">840</property>
 	      <property name="visible">True</property>
 	      <property name="can_focus">True</property>
 	      <property name="show_tabs">True</property>
@@ -5064,8 +5047,8 @@ Premium</property>
 
 		  <child>
 		    <widget class="GtkFixed" id="fixed132">
-		      <property name="width_request">968</property>
-		      <property name="height_request">736</property>
+		      <property name="width_request">1368</property>
+		      <property name="height_request">752</property>
 		      <property name="visible">True</property>
 
 		      <child>
@@ -5615,51 +5598,6 @@ Premium</property>
 		      </child>
 
 		      <child>
-			<widget class="GtkLabel" id="label733">
-			  <property name="width_request">216</property>
-			  <property name="height_request">48</property>
-			  <property name="visible">True</property>
-			  <property name="label" translatable="yes">Spécialité :</property>
-			  <property name="use_underline">False</property>
-			  <property name="use_markup">False</property>
-			  <property name="justify">GTK_JUSTIFY_LEFT</property>
-			  <property name="wrap">False</property>
-			  <property name="selectable">False</property>
-			  <property name="xalign">0.5</property>
-			  <property name="yalign">0.5</property>
-			  <property name="xpad">0</property>
-			  <property name="ypad">0</property>
-			  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
-			  <property name="width_chars">-1</property>
-			  <property name="single_line_mode">False</property>
-			  <property name="angle">0</property>
-			</widget>
-			<packing>
-			  <property name="x">0</property>
-			  <property name="y">448</property>
-			</packing>
-		      </child>
-
-		      <child>
-			<widget class="GtkComboBox" id="combobox9">
-			  <property name="width_request">160</property>
-			  <property name="height_request">24</property>
-			  <property name="visible">True</property>
-			  <property name="items" translatable="yes">YOGA 
-Danse orientale
-Zumba
-Aerobic
-Cardio</property>
-			  <property name="add_tearoffs">False</property>
-			  <property name="focus_on_click">True</property>
-			</widget>
-			<packing>
-			  <property name="x">232</property>
-			  <property name="y">456</property>
-			</packing>
-		      </child>
-
-		      <child>
 			<widget class="GtkLabel" id="label737">
 			  <property name="width_request">152</property>
 			  <property name="height_request">16</property>
@@ -5682,66 +5620,6 @@ Cardio</property>
 			<packing>
 			  <property name="x">64</property>
 			  <property name="y">512</property>
-			</packing>
-		      </child>
-
-		      <child>
-			<widget class="GtkCheckButton" id="checkbutton31">
-			  <property name="width_request">120</property>
-			  <property name="height_request">16</property>
-			  <property name="visible">True</property>
-			  <property name="can_focus">True</property>
-			  <property name="label" translatable="yes">Débutant </property>
-			  <property name="use_underline">True</property>
-			  <property name="relief">GTK_RELIEF_NORMAL</property>
-			  <property name="focus_on_click">True</property>
-			  <property name="active">False</property>
-			  <property name="inconsistent">False</property>
-			  <property name="draw_indicator">True</property>
-			</widget>
-			<packing>
-			  <property name="x">232</property>
-			  <property name="y">512</property>
-			</packing>
-		      </child>
-
-		      <child>
-			<widget class="GtkCheckButton" id="checkbutton32">
-			  <property name="width_request">134</property>
-			  <property name="height_request">32</property>
-			  <property name="visible">True</property>
-			  <property name="can_focus">True</property>
-			  <property name="label" translatable="yes">Intermidiaire</property>
-			  <property name="use_underline">True</property>
-			  <property name="relief">GTK_RELIEF_NORMAL</property>
-			  <property name="focus_on_click">True</property>
-			  <property name="active">False</property>
-			  <property name="inconsistent">False</property>
-			  <property name="draw_indicator">True</property>
-			</widget>
-			<packing>
-			  <property name="x">352</property>
-			  <property name="y">504</property>
-			</packing>
-		      </child>
-
-		      <child>
-			<widget class="GtkCheckButton" id="checkbutton33">
-			  <property name="width_request">126</property>
-			  <property name="height_request">32</property>
-			  <property name="visible">True</property>
-			  <property name="can_focus">True</property>
-			  <property name="label" translatable="yes">Expert</property>
-			  <property name="use_underline">True</property>
-			  <property name="relief">GTK_RELIEF_NORMAL</property>
-			  <property name="focus_on_click">True</property>
-			  <property name="active">False</property>
-			  <property name="inconsistent">False</property>
-			  <property name="draw_indicator">True</property>
-			</widget>
-			<packing>
-			  <property name="x">496</property>
-			  <property name="y">504</property>
 			</packing>
 		      </child>
 
@@ -5785,9 +5663,212 @@ Cardio</property>
 			  <property name="y">208</property>
 			</packing>
 		      </child>
+
+		      <child>
+			<widget class="GtkCheckButton" id="checkbutton31">
+			  <property name="width_request">120</property>
+			  <property name="height_request">16</property>
+			  <property name="visible">True</property>
+			  <property name="can_focus">True</property>
+			  <property name="label" translatable="yes">Yoga</property>
+			  <property name="use_underline">True</property>
+			  <property name="relief">GTK_RELIEF_NORMAL</property>
+			  <property name="focus_on_click">True</property>
+			  <property name="active">False</property>
+			  <property name="inconsistent">False</property>
+			  <property name="draw_indicator">True</property>
+			</widget>
+			<packing>
+			  <property name="x">232</property>
+			  <property name="y">464</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkCheckButton" id="checkbutton32">
+			  <property name="width_request">134</property>
+			  <property name="height_request">32</property>
+			  <property name="visible">True</property>
+			  <property name="can_focus">True</property>
+			  <property name="label" translatable="yes">CrossFit</property>
+			  <property name="use_underline">True</property>
+			  <property name="relief">GTK_RELIEF_NORMAL</property>
+			  <property name="focus_on_click">True</property>
+			  <property name="active">False</property>
+			  <property name="inconsistent">False</property>
+			  <property name="draw_indicator">True</property>
+			</widget>
+			<packing>
+			  <property name="x">296</property>
+			  <property name="y">456</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkCheckButton" id="checkbutton33">
+			  <property name="width_request">144</property>
+			  <property name="height_request">32</property>
+			  <property name="visible">True</property>
+			  <property name="can_focus">True</property>
+			  <property name="label" translatable="yes">Danse orientale</property>
+			  <property name="use_underline">True</property>
+			  <property name="relief">GTK_RELIEF_NORMAL</property>
+			  <property name="focus_on_click">True</property>
+			  <property name="active">False</property>
+			  <property name="inconsistent">False</property>
+			  <property name="draw_indicator">True</property>
+			</widget>
+			<packing>
+			  <property name="x">384</property>
+			  <property name="y">456</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkCheckButton" id="checkbutton131">
+			  <property name="width_request">88</property>
+			  <property name="height_request">32</property>
+			  <property name="visible">True</property>
+			  <property name="can_focus">True</property>
+			  <property name="label" translatable="yes">Cardio</property>
+			  <property name="use_underline">True</property>
+			  <property name="relief">GTK_RELIEF_NORMAL</property>
+			  <property name="focus_on_click">True</property>
+			  <property name="active">False</property>
+			  <property name="inconsistent">False</property>
+			  <property name="draw_indicator">True</property>
+			</widget>
+			<packing>
+			  <property name="x">520</property>
+			  <property name="y">456</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkCheckButton" id="checkbutton132">
+			  <property name="width_request">96</property>
+			  <property name="height_request">32</property>
+			  <property name="visible">True</property>
+			  <property name="can_focus">True</property>
+			  <property name="label" translatable="yes">Aerobic</property>
+			  <property name="use_underline">True</property>
+			  <property name="relief">GTK_RELIEF_NORMAL</property>
+			  <property name="focus_on_click">True</property>
+			  <property name="active">False</property>
+			  <property name="inconsistent">False</property>
+			  <property name="draw_indicator">True</property>
+			</widget>
+			<packing>
+			  <property name="x">608</property>
+			  <property name="y">456</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkCheckButton" id="checkbutton133">
+			  <property name="width_request">112</property>
+			  <property name="height_request">32</property>
+			  <property name="visible">True</property>
+			  <property name="can_focus">True</property>
+			  <property name="label" translatable="yes">Kick-Boxing</property>
+			  <property name="use_underline">True</property>
+			  <property name="relief">GTK_RELIEF_NORMAL</property>
+			  <property name="focus_on_click">True</property>
+			  <property name="active">False</property>
+			  <property name="inconsistent">False</property>
+			  <property name="draw_indicator">True</property>
+			</widget>
+			<packing>
+			  <property name="x">704</property>
+			  <property name="y">456</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkCheckButton" id="checkbutton134">
+			  <property name="width_request">96</property>
+			  <property name="height_request">32</property>
+			  <property name="visible">True</property>
+			  <property name="can_focus">True</property>
+			  <property name="label" translatable="yes">Natation</property>
+			  <property name="use_underline">True</property>
+			  <property name="relief">GTK_RELIEF_NORMAL</property>
+			  <property name="focus_on_click">True</property>
+			  <property name="active">False</property>
+			  <property name="inconsistent">False</property>
+			  <property name="draw_indicator">True</property>
+			</widget>
+			<packing>
+			  <property name="x">824</property>
+			  <property name="y">456</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkCheckButton" id="checkbutton135">
+			  <property name="width_request">134</property>
+			  <property name="height_request">32</property>
+			  <property name="visible">True</property>
+			  <property name="can_focus">True</property>
+			  <property name="label" translatable="yes">Zumba</property>
+			  <property name="use_underline">True</property>
+			  <property name="relief">GTK_RELIEF_NORMAL</property>
+			  <property name="focus_on_click">True</property>
+			  <property name="active">False</property>
+			  <property name="inconsistent">False</property>
+			  <property name="draw_indicator">True</property>
+			</widget>
+			<packing>
+			  <property name="x">928</property>
+			  <property name="y">456</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkLabel" id="label733">
+			  <property name="width_request">216</property>
+			  <property name="height_request">48</property>
+			  <property name="visible">True</property>
+			  <property name="label" translatable="yes">Spécialité :</property>
+			  <property name="use_underline">False</property>
+			  <property name="use_markup">False</property>
+			  <property name="justify">GTK_JUSTIFY_LEFT</property>
+			  <property name="wrap">False</property>
+			  <property name="selectable">False</property>
+			  <property name="xalign">0.5</property>
+			  <property name="yalign">0.5</property>
+			  <property name="xpad">0</property>
+			  <property name="ypad">0</property>
+			  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
+			  <property name="width_chars">-1</property>
+			  <property name="single_line_mode">False</property>
+			  <property name="angle">0</property>
+			</widget>
+			<packing>
+			  <property name="x">0</property>
+			  <property name="y">448</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkComboBox" id="combobox9">
+			  <property name="width_request">160</property>
+			  <property name="height_request">24</property>
+			  <property name="visible">True</property>
+			  <property name="items" translatable="yes">Débutant
+Intermédiaire
+Expert</property>
+			  <property name="add_tearoffs">False</property>
+			  <property name="focus_on_click">True</property>
+			</widget>
+			<packing>
+			  <property name="x">232</property>
+			  <property name="y">504</property>
+			</packing>
+		      </child>
 		    </widget>
 		    <packing>
-		      <property name="x">-8</property>
+		      <property name="x">0</property>
 		      <property name="y">0</property>
 		    </packing>
 		  </child>
@@ -5938,9 +6019,26 @@ Cardio</property>
 		  </child>
 
 		  <child>
+		    <widget class="GtkButton" id="button98">
+		      <property name="width_request">112</property>
+		      <property name="height_request">32</property>
+		      <property name="visible">True</property>
+		      <property name="can_focus">True</property>
+		      <property name="label" translatable="yes">Supprimer</property>
+		      <property name="use_underline">True</property>
+		      <property name="relief">GTK_RELIEF_NORMAL</property>
+		      <property name="focus_on_click">True</property>
+		    </widget>
+		    <packing>
+		      <property name="x">736</property>
+		      <property name="y">24</property>
+		    </packing>
+		  </child>
+
+		  <child>
 		    <widget class="GtkFixed" id="fixed133">
-		      <property name="width_request">928</property>
-		      <property name="height_request">608</property>
+		      <property name="width_request">1120</property>
+		      <property name="height_request">600</property>
 		      <property name="visible">True</property>
 
 		      <child>
@@ -6200,25 +6298,6 @@ Cardio</property>
 		      </child>
 
 		      <child>
-			<widget class="GtkComboBox" id="combobox10">
-			  <property name="width_request">160</property>
-			  <property name="height_request">24</property>
-			  <property name="visible">True</property>
-			  <property name="items" translatable="yes">YOGA 
-Danse orientale
-Zumba
-Aerobic
-Cardio</property>
-			  <property name="add_tearoffs">False</property>
-			  <property name="focus_on_click">True</property>
-			</widget>
-			<packing>
-			  <property name="x">232</property>
-			  <property name="y">456</property>
-			</packing>
-		      </child>
-
-		      <child>
 			<widget class="GtkLabel" id="label750">
 			  <property name="width_request">152</property>
 			  <property name="height_request">16</property>
@@ -6241,66 +6320,6 @@ Cardio</property>
 			<packing>
 			  <property name="x">64</property>
 			  <property name="y">512</property>
-			</packing>
-		      </child>
-
-		      <child>
-			<widget class="GtkCheckButton" id="checkbutton36">
-			  <property name="width_request">120</property>
-			  <property name="height_request">16</property>
-			  <property name="visible">True</property>
-			  <property name="can_focus">True</property>
-			  <property name="label" translatable="yes">Débutant </property>
-			  <property name="use_underline">True</property>
-			  <property name="relief">GTK_RELIEF_NORMAL</property>
-			  <property name="focus_on_click">True</property>
-			  <property name="active">False</property>
-			  <property name="inconsistent">False</property>
-			  <property name="draw_indicator">True</property>
-			</widget>
-			<packing>
-			  <property name="x">232</property>
-			  <property name="y">512</property>
-			</packing>
-		      </child>
-
-		      <child>
-			<widget class="GtkCheckButton" id="checkbutton37">
-			  <property name="width_request">134</property>
-			  <property name="height_request">32</property>
-			  <property name="visible">True</property>
-			  <property name="can_focus">True</property>
-			  <property name="label" translatable="yes">Intermidiaire</property>
-			  <property name="use_underline">True</property>
-			  <property name="relief">GTK_RELIEF_NORMAL</property>
-			  <property name="focus_on_click">True</property>
-			  <property name="active">False</property>
-			  <property name="inconsistent">False</property>
-			  <property name="draw_indicator">True</property>
-			</widget>
-			<packing>
-			  <property name="x">352</property>
-			  <property name="y">504</property>
-			</packing>
-		      </child>
-
-		      <child>
-			<widget class="GtkCheckButton" id="checkbutton38">
-			  <property name="width_request">126</property>
-			  <property name="height_request">32</property>
-			  <property name="visible">True</property>
-			  <property name="can_focus">True</property>
-			  <property name="label" translatable="yes">Expert</property>
-			  <property name="use_underline">True</property>
-			  <property name="relief">GTK_RELIEF_NORMAL</property>
-			  <property name="focus_on_click">True</property>
-			  <property name="active">False</property>
-			  <property name="inconsistent">False</property>
-			  <property name="draw_indicator">True</property>
-			</widget>
-			<packing>
-			  <property name="x">496</property>
-			  <property name="y">504</property>
 			</packing>
 		      </child>
 
@@ -6443,6 +6462,183 @@ Cardio</property>
 		      </child>
 
 		      <child>
+			<widget class="GtkCheckButton" id="checkbutton36">
+			  <property name="width_request">64</property>
+			  <property name="height_request">32</property>
+			  <property name="visible">True</property>
+			  <property name="can_focus">True</property>
+			  <property name="label" translatable="yes">Yoga</property>
+			  <property name="use_underline">True</property>
+			  <property name="relief">GTK_RELIEF_NORMAL</property>
+			  <property name="focus_on_click">True</property>
+			  <property name="active">False</property>
+			  <property name="inconsistent">False</property>
+			  <property name="draw_indicator">True</property>
+			</widget>
+			<packing>
+			  <property name="x">232</property>
+			  <property name="y">456</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkCheckButton" id="checkbutton37">
+			  <property name="width_request">80</property>
+			  <property name="height_request">32</property>
+			  <property name="visible">True</property>
+			  <property name="can_focus">True</property>
+			  <property name="label" translatable="yes">CrossFit</property>
+			  <property name="use_underline">True</property>
+			  <property name="relief">GTK_RELIEF_NORMAL</property>
+			  <property name="focus_on_click">True</property>
+			  <property name="active">False</property>
+			  <property name="inconsistent">False</property>
+			  <property name="draw_indicator">True</property>
+			</widget>
+			<packing>
+			  <property name="x">304</property>
+			  <property name="y">456</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkCheckButton" id="checkbutton38">
+			  <property name="width_request">152</property>
+			  <property name="height_request">32</property>
+			  <property name="visible">True</property>
+			  <property name="can_focus">True</property>
+			  <property name="label" translatable="yes">Danse orientale</property>
+			  <property name="use_underline">True</property>
+			  <property name="relief">GTK_RELIEF_NORMAL</property>
+			  <property name="focus_on_click">True</property>
+			  <property name="active">False</property>
+			  <property name="inconsistent">False</property>
+			  <property name="draw_indicator">True</property>
+			</widget>
+			<packing>
+			  <property name="x">392</property>
+			  <property name="y">456</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkCheckButton" id="checkbutton136">
+			  <property name="width_request">80</property>
+			  <property name="height_request">32</property>
+			  <property name="visible">True</property>
+			  <property name="can_focus">True</property>
+			  <property name="label" translatable="yes">Cardio</property>
+			  <property name="use_underline">True</property>
+			  <property name="relief">GTK_RELIEF_NORMAL</property>
+			  <property name="focus_on_click">True</property>
+			  <property name="active">False</property>
+			  <property name="inconsistent">False</property>
+			  <property name="draw_indicator">True</property>
+			</widget>
+			<packing>
+			  <property name="x">528</property>
+			  <property name="y">456</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkCheckButton" id="checkbutton137">
+			  <property name="width_request">88</property>
+			  <property name="height_request">16</property>
+			  <property name="visible">True</property>
+			  <property name="can_focus">True</property>
+			  <property name="label" translatable="yes">Aerobic</property>
+			  <property name="use_underline">True</property>
+			  <property name="relief">GTK_RELIEF_NORMAL</property>
+			  <property name="focus_on_click">True</property>
+			  <property name="active">False</property>
+			  <property name="inconsistent">False</property>
+			  <property name="draw_indicator">True</property>
+			</widget>
+			<packing>
+			  <property name="x">600</property>
+			  <property name="y">464</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkCheckButton" id="checkbutton138">
+			  <property name="width_request">136</property>
+			  <property name="height_request">32</property>
+			  <property name="visible">True</property>
+			  <property name="can_focus">True</property>
+			  <property name="label" translatable="yes">Kick-Boxing</property>
+			  <property name="use_underline">True</property>
+			  <property name="relief">GTK_RELIEF_NORMAL</property>
+			  <property name="focus_on_click">True</property>
+			  <property name="active">False</property>
+			  <property name="inconsistent">False</property>
+			  <property name="draw_indicator">True</property>
+			</widget>
+			<packing>
+			  <property name="x">688</property>
+			  <property name="y">456</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkCheckButton" id="checkbutton139">
+			  <property name="width_request">96</property>
+			  <property name="height_request">32</property>
+			  <property name="visible">True</property>
+			  <property name="can_focus">True</property>
+			  <property name="label" translatable="yes">Natation</property>
+			  <property name="use_underline">True</property>
+			  <property name="relief">GTK_RELIEF_NORMAL</property>
+			  <property name="focus_on_click">True</property>
+			  <property name="active">False</property>
+			  <property name="inconsistent">False</property>
+			  <property name="draw_indicator">True</property>
+			</widget>
+			<packing>
+			  <property name="x">800</property>
+			  <property name="y">456</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkCheckButton" id="checkbutton140">
+			  <property name="width_request">88</property>
+			  <property name="height_request">32</property>
+			  <property name="visible">True</property>
+			  <property name="can_focus">True</property>
+			  <property name="label" translatable="yes">Zumba</property>
+			  <property name="use_underline">True</property>
+			  <property name="relief">GTK_RELIEF_NORMAL</property>
+			  <property name="focus_on_click">True</property>
+			  <property name="active">False</property>
+			  <property name="inconsistent">False</property>
+			  <property name="draw_indicator">True</property>
+			</widget>
+			<packing>
+			  <property name="x">896</property>
+			  <property name="y">456</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkComboBox" id="combobox10">
+			  <property name="width_request">160</property>
+			  <property name="height_request">32</property>
+			  <property name="visible">True</property>
+			  <property name="items" translatable="yes">Débutant
+Intermédiaire
+Expert</property>
+			  <property name="add_tearoffs">False</property>
+			  <property name="focus_on_click">True</property>
+			</widget>
+			<packing>
+			  <property name="x">232</property>
+			  <property name="y">504</property>
+			</packing>
+		      </child>
+
+		      <child>
 			<widget class="GtkButton" id="button82">
 			  <property name="width_request">152</property>
 			  <property name="height_request">32</property>
@@ -6454,48 +6650,14 @@ Cardio</property>
 			  <property name="focus_on_click">True</property>
 			</widget>
 			<packing>
-			  <property name="x">704</property>
-			  <property name="y">8</property>
-			</packing>
-		      </child>
-
-		      <child>
-			<widget class="GtkButton" id="button97">
-			  <property name="width_request">74</property>
-			  <property name="height_request">29</property>
-			  <property name="visible">True</property>
-			  <property name="can_focus">True</property>
-			  <property name="label" translatable="yes">Afficher</property>
-			  <property name="use_underline">True</property>
-			  <property name="relief">GTK_RELIEF_NORMAL</property>
-			  <property name="focus_on_click">True</property>
-			</widget>
-			<packing>
 			  <property name="x">616</property>
-			  <property name="y">8</property>
+			  <property name="y">0</property>
 			</packing>
 		      </child>
 		    </widget>
 		    <packing>
-		      <property name="x">0</property>
-		      <property name="y">136</property>
-		    </packing>
-		  </child>
-
-		  <child>
-		    <widget class="GtkButton" id="button98">
-		      <property name="width_request">112</property>
-		      <property name="height_request">32</property>
-		      <property name="visible">True</property>
-		      <property name="can_focus">True</property>
-		      <property name="label" translatable="yes">Supprimer</property>
-		      <property name="use_underline">True</property>
-		      <property name="relief">GTK_RELIEF_NORMAL</property>
-		      <property name="focus_on_click">True</property>
-		    </widget>
-		    <packing>
-		      <property name="x">736</property>
-		      <property name="y">24</property>
+		      <property name="x">16</property>
+		      <property name="y">200</property>
 		    </packing>
 		  </child>
 		</widget>
@@ -6637,7 +6799,7 @@ Cardio</property>
 	      </child>
 	    </widget>
 	    <packing>
-	      <property name="x">144</property>
+	      <property name="x">0</property>
 	      <property name="y">0</property>
 	    </packing>
 	  </child>
@@ -8632,40 +8794,6 @@ Cardio</property>
 		  </child>
 
 		  <child>
-		    <widget class="GtkButton" id="button81">
-		      <property name="width_request">144</property>
-		      <property name="height_request">32</property>
-		      <property name="visible">True</property>
-		      <property name="can_focus">True</property>
-		      <property name="label" translatable="yes">Actualiser la liste</property>
-		      <property name="use_underline">True</property>
-		      <property name="relief">GTK_RELIEF_NORMAL</property>
-		      <property name="focus_on_click">True</property>
-		    </widget>
-		    <packing>
-		      <property name="x">544</property>
-		      <property name="y">88</property>
-		    </packing>
-		  </child>
-
-		  <child>
-		    <widget class="GtkButton" id="button99">
-		      <property name="width_request">74</property>
-		      <property name="height_request">29</property>
-		      <property name="visible">True</property>
-		      <property name="can_focus">True</property>
-		      <property name="label" translatable="yes">Afficher</property>
-		      <property name="use_underline">True</property>
-		      <property name="relief">GTK_RELIEF_NORMAL</property>
-		      <property name="focus_on_click">True</property>
-		    </widget>
-		    <packing>
-		      <property name="x">456</property>
-		      <property name="y">88</property>
-		    </packing>
-		  </child>
-
-		  <child>
 		    <widget class="GtkButton" id="button100">
 		      <property name="width_request">82</property>
 		      <property name="height_request">29</property>
@@ -8679,6 +8807,23 @@ Cardio</property>
 		    <packing>
 		      <property name="x">600</property>
 		      <property name="y">16</property>
+		    </packing>
+		  </child>
+
+		  <child>
+		    <widget class="GtkButton" id="button81">
+		      <property name="width_request">144</property>
+		      <property name="height_request">32</property>
+		      <property name="visible">True</property>
+		      <property name="can_focus">True</property>
+		      <property name="label" translatable="yes">Actualiser la liste</property>
+		      <property name="use_underline">True</property>
+		      <property name="relief">GTK_RELIEF_NORMAL</property>
+		      <property name="focus_on_click">True</property>
+		    </widget>
+		    <packing>
+		      <property name="x">464</property>
+		      <property name="y">88</property>
 		    </packing>
 		  </child>
 		</widget>
@@ -9239,32 +9384,6 @@ Cardio</property>
 		  </child>
 
 		  <child>
-		    <widget class="GtkLabel" id="label802">
-		      <property name="width_request">272</property>
-		      <property name="height_request">16</property>
-		      <property name="visible">True</property>
-		      <property name="label" translatable="yes">Capacité maximale de la salle :</property>
-		      <property name="use_underline">False</property>
-		      <property name="use_markup">False</property>
-		      <property name="justify">GTK_JUSTIFY_LEFT</property>
-		      <property name="wrap">False</property>
-		      <property name="selectable">False</property>
-		      <property name="xalign">0.5</property>
-		      <property name="yalign">0.5</property>
-		      <property name="xpad">0</property>
-		      <property name="ypad">0</property>
-		      <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
-		      <property name="width_chars">-1</property>
-		      <property name="single_line_mode">False</property>
-		      <property name="angle">0</property>
-		    </widget>
-		    <packing>
-		      <property name="x">48</property>
-		      <property name="y">784</property>
-		    </packing>
-		  </child>
-
-		  <child>
 		    <widget class="GtkLabel" id="label801">
 		      <property name="width_request">240</property>
 		      <property name="height_request">24</property>
@@ -9770,7 +9889,7 @@ Piscine</property>
 		      <property name="group">radiobutton22</property>
 		    </widget>
 		    <packing>
-		      <property name="x">600</property>
+		      <property name="x">448</property>
 		      <property name="y">728</property>
 		    </packing>
 		  </child>
@@ -9809,6 +9928,32 @@ Piscine</property>
 		    <packing>
 		      <property name="x">960</property>
 		      <property name="y">792</property>
+		    </packing>
+		  </child>
+
+		  <child>
+		    <widget class="GtkLabel" id="label802">
+		      <property name="width_request">272</property>
+		      <property name="height_request">16</property>
+		      <property name="visible">True</property>
+		      <property name="label" translatable="yes">Capacité maximale du centre :</property>
+		      <property name="use_underline">False</property>
+		      <property name="use_markup">False</property>
+		      <property name="justify">GTK_JUSTIFY_LEFT</property>
+		      <property name="wrap">False</property>
+		      <property name="selectable">False</property>
+		      <property name="xalign">0.5</property>
+		      <property name="yalign">0.5</property>
+		      <property name="xpad">0</property>
+		      <property name="ypad">0</property>
+		      <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
+		      <property name="width_chars">-1</property>
+		      <property name="single_line_mode">False</property>
+		      <property name="angle">0</property>
+		    </widget>
+		    <packing>
+		      <property name="x">48</property>
+		      <property name="y">784</property>
 		    </packing>
 		  </child>
 		</widget>
@@ -9955,9 +10100,35 @@ Piscine</property>
 		  </child>
 
 		  <child>
+		    <widget class="GtkLabel" id="label923">
+		      <property name="width_request">200</property>
+		      <property name="height_request">33</property>
+		      <property name="visible">True</property>
+		      <property name="label" translatable="yes">Capacité maximale du centre :</property>
+		      <property name="use_underline">False</property>
+		      <property name="use_markup">False</property>
+		      <property name="justify">GTK_JUSTIFY_LEFT</property>
+		      <property name="wrap">False</property>
+		      <property name="selectable">False</property>
+		      <property name="xalign">0.5</property>
+		      <property name="yalign">0.5</property>
+		      <property name="xpad">0</property>
+		      <property name="ypad">0</property>
+		      <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
+		      <property name="width_chars">-1</property>
+		      <property name="single_line_mode">False</property>
+		      <property name="angle">0</property>
+		    </widget>
+		    <packing>
+		      <property name="x">80</property>
+		      <property name="y">792</property>
+		    </packing>
+		  </child>
+
+		  <child>
 		    <widget class="GtkFixed" id="fixed137">
-		      <property name="width_request">1152</property>
-		      <property name="height_request">779</property>
+		      <property name="width_request">1096</property>
+		      <property name="height_request">808</property>
 		      <property name="visible">True</property>
 
 		      <child>
@@ -10295,32 +10466,6 @@ Piscine</property>
 			<packing>
 			  <property name="x">80</property>
 			  <property name="y">680</property>
-			</packing>
-		      </child>
-
-		      <child>
-			<widget class="GtkLabel" id="label817">
-			  <property name="width_request">272</property>
-			  <property name="height_request">16</property>
-			  <property name="visible">True</property>
-			  <property name="label" translatable="yes">Capacité maximale de la salle :</property>
-			  <property name="use_underline">False</property>
-			  <property name="use_markup">False</property>
-			  <property name="justify">GTK_JUSTIFY_LEFT</property>
-			  <property name="wrap">False</property>
-			  <property name="selectable">False</property>
-			  <property name="xalign">0.5</property>
-			  <property name="yalign">0.5</property>
-			  <property name="xpad">0</property>
-			  <property name="ypad">0</property>
-			  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
-			  <property name="width_chars">-1</property>
-			  <property name="single_line_mode">False</property>
-			  <property name="angle">0</property>
-			</widget>
-			<packing>
-			  <property name="x">48</property>
-			  <property name="y">784</property>
 			</packing>
 		      </child>
 
@@ -10816,26 +10961,6 @@ Piscine</property>
 		      </child>
 
 		      <child>
-			<widget class="GtkSpinButton" id="spinbutton65">
-			  <property name="width_request">60</property>
-			  <property name="height_request">27</property>
-			  <property name="visible">True</property>
-			  <property name="can_focus">True</property>
-			  <property name="climb_rate">1</property>
-			  <property name="digits">0</property>
-			  <property name="numeric">False</property>
-			  <property name="update_policy">GTK_UPDATE_ALWAYS</property>
-			  <property name="snap_to_ticks">False</property>
-			  <property name="wrap">False</property>
-			  <property name="adjustment">1 10 500 5 10 10</property>
-			</widget>
-			<packing>
-			  <property name="x">344</property>
-			  <property name="y">776</property>
-			</packing>
-		      </child>
-
-		      <child>
 			<widget class="GtkTreeView" id="treeview12">
 			  <property name="width_request">312</property>
 			  <property name="height_request">56</property>
@@ -10856,23 +10981,6 @@ Piscine</property>
 		      </child>
 
 		      <child>
-			<widget class="GtkButton" id="button101">
-			  <property name="width_request">82</property>
-			  <property name="height_request">29</property>
-			  <property name="visible">True</property>
-			  <property name="can_focus">True</property>
-			  <property name="label" translatable="yes">Afficher</property>
-			  <property name="use_underline">True</property>
-			  <property name="relief">GTK_RELIEF_NORMAL</property>
-			  <property name="focus_on_click">True</property>
-			</widget>
-			<packing>
-			  <property name="x">496</property>
-			  <property name="y">32</property>
-			</packing>
-		      </child>
-
-		      <child>
 			<widget class="GtkButton" id="button85">
 			  <property name="width_request">136</property>
 			  <property name="height_request">32</property>
@@ -10884,14 +10992,34 @@ Piscine</property>
 			  <property name="focus_on_click">True</property>
 			</widget>
 			<packing>
-			  <property name="x">592</property>
+			  <property name="x">528</property>
 			  <property name="y">32</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkSpinButton" id="spinbutton79">
+			  <property name="width_request">60</property>
+			  <property name="height_request">27</property>
+			  <property name="visible">True</property>
+			  <property name="can_focus">True</property>
+			  <property name="climb_rate">1</property>
+			  <property name="digits">0</property>
+			  <property name="numeric">False</property>
+			  <property name="update_policy">GTK_UPDATE_ALWAYS</property>
+			  <property name="snap_to_ticks">False</property>
+			  <property name="wrap">False</property>
+			  <property name="adjustment">1 0 100 1 10 10</property>
+			</widget>
+			<packing>
+			  <property name="x">336</property>
+			  <property name="y">768</property>
 			</packing>
 		      </child>
 		    </widget>
 		    <packing>
-		      <property name="x">-16</property>
-		      <property name="y">48</property>
+		      <property name="x">0</property>
+		      <property name="y">24</property>
 		    </packing>
 		  </child>
 		</widget>
@@ -11180,32 +11308,6 @@ Piscine</property>
 		  </child>
 
 		  <child>
-		    <widget class="GtkLabel" id="label111">
-		      <property name="width_request">128</property>
-		      <property name="height_request">16</property>
-		      <property name="visible">True</property>
-		      <property name="label" translatable="yes">Type :</property>
-		      <property name="use_underline">False</property>
-		      <property name="use_markup">False</property>
-		      <property name="justify">GTK_JUSTIFY_LEFT</property>
-		      <property name="wrap">False</property>
-		      <property name="selectable">False</property>
-		      <property name="xalign">0.5</property>
-		      <property name="yalign">0.5</property>
-		      <property name="xpad">0</property>
-		      <property name="ypad">0</property>
-		      <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
-		      <property name="width_chars">-1</property>
-		      <property name="single_line_mode">False</property>
-		      <property name="angle">0</property>
-		    </widget>
-		    <packing>
-		      <property name="x">0</property>
-		      <property name="y">136</property>
-		    </packing>
-		  </child>
-
-		  <child>
 		    <widget class="GtkLabel" id="label112">
 		      <property name="width_request">120</property>
 		      <property name="height_request">24</property>
@@ -11268,28 +11370,6 @@ Piscine</property>
 		    <packing>
 		      <property name="x">184</property>
 		      <property name="y">184</property>
-		    </packing>
-		  </child>
-
-		  <child>
-		    <widget class="GtkComboBox" id="combobox1">
-		      <property name="width_request">156</property>
-		      <property name="height_request">32</property>
-		      <property name="visible">True</property>
-		      <property name="items" translatable="yes">Haltères
-Barres olympiques
-Piscine
-Vélo
-Tapis roulantes
-Elliptique
-Tapis de sol
-</property>
-		      <property name="add_tearoffs">False</property>
-		      <property name="focus_on_click">True</property>
-		    </widget>
-		    <packing>
-		      <property name="x">184</property>
-		      <property name="y">120</property>
 		    </packing>
 		  </child>
 
@@ -11470,6 +11550,54 @@ Tapis de sol
 		      <property name="y">240</property>
 		    </packing>
 		  </child>
+
+		  <child>
+		    <widget class="GtkLabel" id="label111">
+		      <property name="width_request">176</property>
+		      <property name="height_request">16</property>
+		      <property name="visible">True</property>
+		      <property name="label" translatable="yes">Type d'activité :</property>
+		      <property name="use_underline">False</property>
+		      <property name="use_markup">False</property>
+		      <property name="justify">GTK_JUSTIFY_LEFT</property>
+		      <property name="wrap">False</property>
+		      <property name="selectable">False</property>
+		      <property name="xalign">0.5</property>
+		      <property name="yalign">0.5</property>
+		      <property name="xpad">0</property>
+		      <property name="ypad">0</property>
+		      <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
+		      <property name="width_chars">-1</property>
+		      <property name="single_line_mode">False</property>
+		      <property name="angle">0</property>
+		    </widget>
+		    <packing>
+		      <property name="x">0</property>
+		      <property name="y">136</property>
+		    </packing>
+		  </child>
+
+		  <child>
+		    <widget class="GtkComboBox" id="combobox1">
+		      <property name="width_request">160</property>
+		      <property name="height_request">40</property>
+		      <property name="visible">True</property>
+		      <property name="items" translatable="yes">Yoga
+CrossFit
+Danse orientale
+Cardio
+Aerobic
+Kick-Boxing
+Natation
+Zumba</property>
+		      <property name="add_tearoffs">False</property>
+		      <property name="focus_on_click">True</property>
+		    </widget>
+		    <packing>
+		      <property name="x">184</property>
+		      <property name="y">120</property>
+		    </packing>
+		  </child>
 		</widget>
 		<packing>
 		  <property name="tab_expand">False</property>
@@ -11641,40 +11769,6 @@ Tapis de sol
 		  </child>
 
 		  <child>
-		    <widget class="GtkButton" id="button103">
-		      <property name="width_request">82</property>
-		      <property name="height_request">29</property>
-		      <property name="visible">True</property>
-		      <property name="can_focus">True</property>
-		      <property name="label" translatable="yes">Afficher</property>
-		      <property name="use_underline">True</property>
-		      <property name="relief">GTK_RELIEF_NORMAL</property>
-		      <property name="focus_on_click">True</property>
-		    </widget>
-		    <packing>
-		      <property name="x">560</property>
-		      <property name="y">160</property>
-		    </packing>
-		  </child>
-
-		  <child>
-		    <widget class="GtkButton" id="button86">
-		      <property name="width_request">152</property>
-		      <property name="height_request">32</property>
-		      <property name="visible">True</property>
-		      <property name="can_focus">True</property>
-		      <property name="label" translatable="yes">Actualiser la liste</property>
-		      <property name="use_underline">True</property>
-		      <property name="relief">GTK_RELIEF_NORMAL</property>
-		      <property name="focus_on_click">True</property>
-		    </widget>
-		    <packing>
-		      <property name="x">656</property>
-		      <property name="y">160</property>
-		    </packing>
-		  </child>
-
-		  <child>
 		    <widget class="GtkButton" id="button104">
 		      <property name="width_request">82</property>
 		      <property name="height_request">29</property>
@@ -11713,8 +11807,8 @@ Tapis de sol
 
 		  <child>
 		    <widget class="GtkFixed" id="fixed138">
-		      <property name="width_request">656</property>
-		      <property name="height_request">336</property>
+		      <property name="width_request">720</property>
+		      <property name="height_request">352</property>
 		      <property name="visible">True</property>
 
 		      <child>
@@ -11764,32 +11858,6 @@ Tapis de sol
 		      </child>
 
 		      <child>
-			<widget class="GtkLabel" id="label823">
-			  <property name="width_request">128</property>
-			  <property name="height_request">16</property>
-			  <property name="visible">True</property>
-			  <property name="label" translatable="yes">Type :</property>
-			  <property name="use_underline">False</property>
-			  <property name="use_markup">False</property>
-			  <property name="justify">GTK_JUSTIFY_LEFT</property>
-			  <property name="wrap">False</property>
-			  <property name="selectable">False</property>
-			  <property name="xalign">0.5</property>
-			  <property name="yalign">0.5</property>
-			  <property name="xpad">0</property>
-			  <property name="ypad">0</property>
-			  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
-			  <property name="width_chars">-1</property>
-			  <property name="single_line_mode">False</property>
-			  <property name="angle">0</property>
-			</widget>
-			<packing>
-			  <property name="x">0</property>
-			  <property name="y">136</property>
-			</packing>
-		      </child>
-
-		      <child>
 			<widget class="GtkLabel" id="label824">
 			  <property name="width_request">120</property>
 			  <property name="height_request">24</property>
@@ -11832,28 +11900,6 @@ Tapis de sol
 			<packing>
 			  <property name="x">184</property>
 			  <property name="y">184</property>
-			</packing>
-		      </child>
-
-		      <child>
-			<widget class="GtkComboBox" id="combobox13">
-			  <property name="width_request">156</property>
-			  <property name="height_request">32</property>
-			  <property name="visible">True</property>
-			  <property name="items" translatable="yes">Haltères
-Barres olympiques
-Piscine
-Vélo
-Tapis roulantes
-Elliptique
-Tapis de sol
-</property>
-			  <property name="add_tearoffs">False</property>
-			  <property name="focus_on_click">True</property>
-			</widget>
-			<packing>
-			  <property name="x">184</property>
-			  <property name="y">120</property>
 			</packing>
 		      </child>
 
@@ -11970,10 +12016,75 @@ Tapis de sol
 			  <property name="y">240</property>
 			</packing>
 		      </child>
+
+		      <child>
+			<widget class="GtkLabel" id="label823">
+			  <property name="width_request">176</property>
+			  <property name="height_request">16</property>
+			  <property name="visible">True</property>
+			  <property name="label" translatable="yes">Type d'activité </property>
+			  <property name="use_underline">False</property>
+			  <property name="use_markup">False</property>
+			  <property name="justify">GTK_JUSTIFY_LEFT</property>
+			  <property name="wrap">False</property>
+			  <property name="selectable">False</property>
+			  <property name="xalign">0.5</property>
+			  <property name="yalign">0.5</property>
+			  <property name="xpad">0</property>
+			  <property name="ypad">0</property>
+			  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
+			  <property name="width_chars">-1</property>
+			  <property name="single_line_mode">False</property>
+			  <property name="angle">0</property>
+			</widget>
+			<packing>
+			  <property name="x">0</property>
+			  <property name="y">136</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkComboBox" id="combobox13">
+			  <property name="width_request">152</property>
+			  <property name="height_request">40</property>
+			  <property name="visible">True</property>
+			  <property name="items" translatable="yes">Yoga
+CrossFit
+Danse orientale
+Cardio
+Aerobic
+Kick-Boxing
+Natation
+Zumba</property>
+			  <property name="add_tearoffs">False</property>
+			  <property name="focus_on_click">True</property>
+			</widget>
+			<packing>
+			  <property name="x">184</property>
+			  <property name="y">120</property>
+			</packing>
+		      </child>
 		    </widget>
 		    <packing>
 		      <property name="x">32</property>
 		      <property name="y">256</property>
+		    </packing>
+		  </child>
+
+		  <child>
+		    <widget class="GtkButton" id="button86">
+		      <property name="width_request">152</property>
+		      <property name="height_request">32</property>
+		      <property name="visible">True</property>
+		      <property name="can_focus">True</property>
+		      <property name="label" translatable="yes">Actualiser la liste</property>
+		      <property name="use_underline">True</property>
+		      <property name="relief">GTK_RELIEF_NORMAL</property>
+		      <property name="focus_on_click">True</property>
+		    </widget>
+		    <packing>
+		      <property name="x">584</property>
+		      <property name="y">144</property>
 		    </packing>
 		  </child>
 		</widget>
@@ -12554,26 +12665,6 @@ Tapis de sol
 		      </child>
 
 		      <child>
-			<widget class="GtkEntry" id="entry369">
-			  <property name="width_request">160</property>
-			  <property name="height_request">27</property>
-			  <property name="visible">True</property>
-			  <property name="can_focus">True</property>
-			  <property name="editable">True</property>
-			  <property name="visibility">True</property>
-			  <property name="max_length">0</property>
-			  <property name="text" translatable="yes"></property>
-			  <property name="has_frame">True</property>
-			  <property name="invisible_char">•</property>
-			  <property name="activates_default">False</property>
-			</widget>
-			<packing>
-			  <property name="x">352</property>
-			  <property name="y">360</property>
-			</packing>
-		      </child>
-
-		      <child>
 			<widget class="GtkEntry" id="entry370">
 			  <property name="width_request">160</property>
 			  <property name="height_request">27</property>
@@ -12714,32 +12805,6 @@ Tapis de sol
 			<packing>
 			  <property name="x">64</property>
 			  <property name="y">128</property>
-			</packing>
-		      </child>
-
-		      <child>
-			<widget class="GtkLabel" id="label839">
-			  <property name="width_request">232</property>
-			  <property name="height_request">24</property>
-			  <property name="visible">True</property>
-			  <property name="label" translatable="yes">Salle / Zone d'entrainement :</property>
-			  <property name="use_underline">False</property>
-			  <property name="use_markup">False</property>
-			  <property name="justify">GTK_JUSTIFY_LEFT</property>
-			  <property name="wrap">False</property>
-			  <property name="selectable">False</property>
-			  <property name="xalign">0.5</property>
-			  <property name="yalign">0.5</property>
-			  <property name="xpad">0</property>
-			  <property name="ypad">0</property>
-			  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
-			  <property name="width_chars">-1</property>
-			  <property name="single_line_mode">False</property>
-			  <property name="angle">0</property>
-			</widget>
-			<packing>
-			  <property name="x">48</property>
-			  <property name="y">368</property>
 			</packing>
 		      </child>
 
@@ -12923,6 +12988,50 @@ Tapis de sol
 			<packing>
 			  <property name="x">64</property>
 			  <property name="y">488</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkLabel" id="label839">
+			  <property name="width_request">232</property>
+			  <property name="height_request">24</property>
+			  <property name="visible">True</property>
+			  <property name="label" translatable="yes">Salle / Zone d'évènement :</property>
+			  <property name="use_underline">False</property>
+			  <property name="use_markup">False</property>
+			  <property name="justify">GTK_JUSTIFY_LEFT</property>
+			  <property name="wrap">False</property>
+			  <property name="selectable">False</property>
+			  <property name="xalign">0.5</property>
+			  <property name="yalign">0.5</property>
+			  <property name="xpad">0</property>
+			  <property name="ypad">0</property>
+			  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
+			  <property name="width_chars">-1</property>
+			  <property name="single_line_mode">False</property>
+			  <property name="angle">0</property>
+			</widget>
+			<packing>
+			  <property name="x">48</property>
+			  <property name="y">368</property>
+			</packing>
+		      </child>
+
+		      <child>
+			<widget class="GtkComboBox" id="combobox18">
+			  <property name="width_request">160</property>
+			  <property name="height_request">31</property>
+			  <property name="visible">True</property>
+			  <property name="items" translatable="yes">Salle 1
+Salle 2
+Salle 3
+Sale 4</property>
+			  <property name="add_tearoffs">False</property>
+			  <property name="focus_on_click">True</property>
+			</widget>
+			<packing>
+			  <property name="x">352</property>
+			  <property name="y">360</property>
 			</packing>
 		      </child>
 		    </widget>
@@ -13468,26 +13577,6 @@ Tapis de sol
 		      </child>
 
 		      <child>
-			<widget class="GtkEntry" id="entry377">
-			  <property name="width_request">160</property>
-			  <property name="height_request">27</property>
-			  <property name="visible">True</property>
-			  <property name="can_focus">True</property>
-			  <property name="editable">True</property>
-			  <property name="visibility">True</property>
-			  <property name="max_length">0</property>
-			  <property name="text" translatable="yes"></property>
-			  <property name="has_frame">True</property>
-			  <property name="invisible_char">•</property>
-			  <property name="activates_default">False</property>
-			</widget>
-			<packing>
-			  <property name="x">352</property>
-			  <property name="y">360</property>
-			</packing>
-		      </child>
-
-		      <child>
 			<widget class="GtkEntry" id="entry378">
 			  <property name="width_request">160</property>
 			  <property name="height_request">27</property>
@@ -13770,6 +13859,24 @@ Tapis de sol
 			  <property name="y">488</property>
 			</packing>
 		      </child>
+
+		      <child>
+			<widget class="GtkComboBox" id="combobox19">
+			  <property name="width_request">160</property>
+			  <property name="height_request">31</property>
+			  <property name="visible">True</property>
+			  <property name="items" translatable="yes">Salle 1
+Salle 2
+Salle 3
+Sale 4</property>
+			  <property name="add_tearoffs">False</property>
+			  <property name="focus_on_click">True</property>
+			</widget>
+			<packing>
+			  <property name="x">352</property>
+			  <property name="y">360</property>
+			</packing>
+		      </child>
 		    </widget>
 		    <packing>
 		      <property name="x">0</property>
@@ -13980,7 +14087,7 @@ Tapis de sol
       <child>
 	<widget class="GtkLabel" id="label48">
 	  <property name="visible">True</property>
-	  <property name="label" translatable="yes">Évènemets</property>
+	  <property name="label" translatable="yes">Évènements</property>
 	  <property name="use_underline">False</property>
 	  <property name="use_markup">False</property>
 	  <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -14495,23 +14602,6 @@ Tapis de sol
 	  </child>
 
 	  <child>
-	    <widget class="GtkButton" id="button26">
-	      <property name="width_request">74</property>
-	      <property name="height_request">29</property>
-	      <property name="visible">True</property>
-	      <property name="can_focus">True</property>
-	      <property name="label" translatable="yes">Refuser</property>
-	      <property name="use_underline">True</property>
-	      <property name="relief">GTK_RELIEF_NORMAL</property>
-	      <property name="focus_on_click">True</property>
-	    </widget>
-	    <packing>
-	      <property name="x">1264</property>
-	      <property name="y">248</property>
-	    </packing>
-	  </child>
-
-	  <child>
 	    <widget class="GtkLabel" id="label188">
 	      <property name="width_request">152</property>
 	      <property name="height_request">24</property>
@@ -14551,6 +14641,23 @@ Tapis de sol
 	    <packing>
 	      <property name="x">1240</property>
 	      <property name="y">104</property>
+	    </packing>
+	  </child>
+
+	  <child>
+	    <widget class="GtkButton" id="button26">
+	      <property name="width_request">74</property>
+	      <property name="height_request">29</property>
+	      <property name="visible">True</property>
+	      <property name="can_focus">True</property>
+	      <property name="label" translatable="yes">Refuser</property>
+	      <property name="use_underline">True</property>
+	      <property name="relief">GTK_RELIEF_NORMAL</property>
+	      <property name="focus_on_click">True</property>
+	    </widget>
+	    <packing>
+	      <property name="x">1352</property>
+	      <property name="y">200</property>
 	    </packing>
 	  </child>
 	</widget>
@@ -15297,11 +15404,28 @@ Tapis de sol
       </child>
 
       <child>
-	<widget class="GtkFixed" id="fixed72">
+	<widget class="GtkFixed" id="fixed77">
 	  <property name="visible">True</property>
 
 	  <child>
-	    <widget class="GtkCList" id="clist2">
+	    <widget class="GtkButton" id="button59">
+	      <property name="width_request">136</property>
+	      <property name="height_request">29</property>
+	      <property name="visible">True</property>
+	      <property name="can_focus">True</property>
+	      <property name="label" translatable="yes">Choisir </property>
+	      <property name="use_underline">True</property>
+	      <property name="relief">GTK_RELIEF_NORMAL</property>
+	      <property name="focus_on_click">True</property>
+	    </widget>
+	    <packing>
+	      <property name="x">528</property>
+	      <property name="y">304</property>
+	    </packing>
+	  </child>
+
+	  <child>
+	    <widget class="GtkCList" id="clist3">
 	      <property name="width_request">744</property>
 	      <property name="height_request">208</property>
 	      <property name="visible">True</property>
@@ -15313,7 +15437,7 @@ Tapis de sol
 	      <property name="shadow_type">GTK_SHADOW_IN</property>
 
 	      <child>
-		<widget class="GtkLabel" id="label216">
+		<widget class="GtkLabel" id="label909">
 		  <property name="visible">True</property>
 		  <property name="label" translatable="yes">ID</property>
 		  <property name="use_underline">False</property>
@@ -15333,7 +15457,7 @@ Tapis de sol
 	      </child>
 
 	      <child>
-		<widget class="GtkLabel" id="label217">
+		<widget class="GtkLabel" id="label910">
 		  <property name="visible">True</property>
 		  <property name="label" translatable="yes">Nom</property>
 		  <property name="use_underline">False</property>
@@ -15353,7 +15477,7 @@ Tapis de sol
 	      </child>
 
 	      <child>
-		<widget class="GtkLabel" id="label218">
+		<widget class="GtkLabel" id="label911">
 		  <property name="visible">True</property>
 		  <property name="label" translatable="yes">Prénom</property>
 		  <property name="use_underline">False</property>
@@ -15373,7 +15497,7 @@ Tapis de sol
 	      </child>
 
 	      <child>
-		<widget class="GtkLabel" id="label219">
+		<widget class="GtkLabel" id="label912">
 		  <property name="visible">True</property>
 		  <property name="label" translatable="yes">Date de la séance</property>
 		  <property name="use_underline">False</property>
@@ -15393,7 +15517,7 @@ Tapis de sol
 	      </child>
 
 	      <child>
-		<widget class="GtkLabel" id="label220">
+		<widget class="GtkLabel" id="label913">
 		  <property name="visible">True</property>
 		  <property name="label" translatable="yes">Heure de la séance</property>
 		  <property name="use_underline">False</property>
@@ -15413,7 +15537,7 @@ Tapis de sol
 	      </child>
 
 	      <child>
-		<widget class="GtkLabel" id="label221">
+		<widget class="GtkLabel" id="label914">
 		  <property name="visible">True</property>
 		  <property name="label" translatable="yes">activité</property>
 		  <property name="use_underline">False</property>
@@ -15433,7 +15557,7 @@ Tapis de sol
 	      </child>
 
 	      <child>
-		<widget class="GtkLabel" id="label222">
+		<widget class="GtkLabel" id="label915">
 		  <property name="visible">True</property>
 		  <property name="label" translatable="yes">Disponibilité</property>
 		  <property name="use_underline">False</property>
@@ -15457,106 +15581,10 @@ Tapis de sol
 	      </child>
 	    </widget>
 	    <packing>
-	      <property name="x">64</property>
-	      <property name="y">32</property>
+	      <property name="x">112</property>
+	      <property name="y">40</property>
 	    </packing>
 	  </child>
-
-	  <child>
-	    <widget class="GtkEntry" id="entry95">
-	      <property name="width_request">160</property>
-	      <property name="height_request">27</property>
-	      <property name="visible">True</property>
-	      <property name="can_focus">True</property>
-	      <property name="editable">True</property>
-	      <property name="visibility">True</property>
-	      <property name="max_length">0</property>
-	      <property name="text" translatable="yes"></property>
-	      <property name="has_frame">True</property>
-	      <property name="invisible_char">•</property>
-	      <property name="activates_default">False</property>
-	    </widget>
-	    <packing>
-	      <property name="x">472</property>
-	      <property name="y">304</property>
-	    </packing>
-	  </child>
-
-	  <child>
-	    <widget class="GtkButton" id="button31">
-	      <property name="width_request">74</property>
-	      <property name="height_request">29</property>
-	      <property name="visible">True</property>
-	      <property name="can_focus">True</property>
-	      <property name="label" translatable="yes">S'inscrire</property>
-	      <property name="use_underline">True</property>
-	      <property name="relief">GTK_RELIEF_NORMAL</property>
-	      <property name="focus_on_click">True</property>
-	    </widget>
-	    <packing>
-	      <property name="x">680</property>
-	      <property name="y">384</property>
-	    </packing>
-	  </child>
-
-	  <child>
-	    <widget class="GtkLabel" id="label223">
-	      <property name="width_request">104</property>
-	      <property name="height_request">32</property>
-	      <property name="visible">True</property>
-	      <property name="label" translatable="yes">ID :</property>
-	      <property name="use_underline">False</property>
-	      <property name="use_markup">False</property>
-	      <property name="justify">GTK_JUSTIFY_LEFT</property>
-	      <property name="wrap">False</property>
-	      <property name="selectable">False</property>
-	      <property name="xalign">0.5</property>
-	      <property name="yalign">0.5</property>
-	      <property name="xpad">0</property>
-	      <property name="ypad">0</property>
-	      <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
-	      <property name="width_chars">-1</property>
-	      <property name="single_line_mode">False</property>
-	      <property name="angle">0</property>
-	    </widget>
-	    <packing>
-	      <property name="x">368</property>
-	      <property name="y">304</property>
-	    </packing>
-	  </child>
-	</widget>
-	<packing>
-	  <property name="tab_expand">False</property>
-	  <property name="tab_fill">True</property>
-	</packing>
-      </child>
-
-      <child>
-	<widget class="GtkLabel" id="label194">
-	  <property name="visible">True</property>
-	  <property name="label" translatable="yes">Séances d'entrainement </property>
-	  <property name="use_underline">False</property>
-	  <property name="use_markup">False</property>
-	  <property name="justify">GTK_JUSTIFY_LEFT</property>
-	  <property name="wrap">False</property>
-	  <property name="selectable">False</property>
-	  <property name="xalign">0.5</property>
-	  <property name="yalign">0.5</property>
-	  <property name="xpad">0</property>
-	  <property name="ypad">0</property>
-	  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
-	  <property name="width_chars">-1</property>
-	  <property name="single_line_mode">False</property>
-	  <property name="angle">0</property>
-	</widget>
-	<packing>
-	  <property name="type">tab</property>
-	</packing>
-      </child>
-
-      <child>
-	<widget class="GtkFixed" id="fixed77">
-	  <property name="visible">True</property>
 
 	  <child>
 	    <widget class="GtkLabel" id="label489">
@@ -15579,8 +15607,8 @@ Tapis de sol
 	      <property name="angle">0</property>
 	    </widget>
 	    <packing>
-	      <property name="x">80</property>
-	      <property name="y">64</property>
+	      <property name="x">144</property>
+	      <property name="y">264</property>
 	    </packing>
 	  </child>
 
@@ -15626,24 +15654,24 @@ Tapis de sol
 	      </child>
 	    </widget>
 	    <packing>
-	      <property name="x">280</property>
-	      <property name="y">64</property>
+	      <property name="x">328</property>
+	      <property name="y">272</property>
 	    </packing>
 	  </child>
 
 	  <child>
-	    <widget class="GtkButton" id="button59">
-	      <property name="width_request">136</property>
+	    <widget class="GtkButton" id="button110">
+	      <property name="width_request">82</property>
 	      <property name="height_request">29</property>
 	      <property name="visible">True</property>
 	      <property name="can_focus">True</property>
-	      <property name="label" translatable="yes">Choisir </property>
+	      <property name="label" translatable="yes">Afficher</property>
 	      <property name="use_underline">True</property>
 	      <property name="relief">GTK_RELIEF_NORMAL</property>
 	      <property name="focus_on_click">True</property>
 	    </widget>
 	    <packing>
-	      <property name="x">416</property>
+	      <property name="x">872</property>
 	      <property name="y">128</property>
 	    </packing>
 	  </child>
@@ -15716,34 +15744,8 @@ Tapis de sol
 	      <property name="activates_default">False</property>
 	    </widget>
 	    <packing>
-	      <property name="x">688</property>
+	      <property name="x">752</property>
 	      <property name="y">208</property>
-	    </packing>
-	  </child>
-
-	  <child>
-	    <widget class="GtkLabel" id="label640">
-	      <property name="width_request">120</property>
-	      <property name="height_request">17</property>
-	      <property name="visible">True</property>
-	      <property name="label" translatable="yes">Identifiant :</property>
-	      <property name="use_underline">False</property>
-	      <property name="use_markup">False</property>
-	      <property name="justify">GTK_JUSTIFY_LEFT</property>
-	      <property name="wrap">False</property>
-	      <property name="selectable">False</property>
-	      <property name="xalign">0.5</property>
-	      <property name="yalign">0.5</property>
-	      <property name="xpad">0</property>
-	      <property name="ypad">0</property>
-	      <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
-	      <property name="width_chars">-1</property>
-	      <property name="single_line_mode">False</property>
-	      <property name="angle">0</property>
-	    </widget>
-	    <packing>
-	      <property name="x">576</property>
-	      <property name="y">216</property>
 	    </packing>
 	  </child>
 
@@ -15761,6 +15763,49 @@ Tapis de sol
 	    <packing>
 	      <property name="x">672</property>
 	      <property name="y">256</property>
+	    </packing>
+	  </child>
+
+	  <child>
+	    <widget class="GtkButton" id="button111">
+	      <property name="width_request">82</property>
+	      <property name="height_request">29</property>
+	      <property name="visible">True</property>
+	      <property name="can_focus">True</property>
+	      <property name="label" translatable="yes">Afficher</property>
+	      <property name="use_underline">True</property>
+	      <property name="relief">GTK_RELIEF_NORMAL</property>
+	      <property name="focus_on_click">True</property>
+	    </widget>
+	    <packing>
+	      <property name="x">632</property>
+	      <property name="y">128</property>
+	    </packing>
+	  </child>
+
+	  <child>
+	    <widget class="GtkLabel" id="label640">
+	      <property name="width_request">120</property>
+	      <property name="height_request">17</property>
+	      <property name="visible">True</property>
+	      <property name="label" translatable="yes">ID Évènement :</property>
+	      <property name="use_underline">False</property>
+	      <property name="use_markup">False</property>
+	      <property name="justify">GTK_JUSTIFY_LEFT</property>
+	      <property name="wrap">False</property>
+	      <property name="selectable">False</property>
+	      <property name="xalign">0.5</property>
+	      <property name="yalign">0.5</property>
+	      <property name="xpad">0</property>
+	      <property name="ypad">0</property>
+	      <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
+	      <property name="width_chars">-1</property>
+	      <property name="single_line_mode">False</property>
+	      <property name="angle">0</property>
+	    </widget>
+	    <packing>
+	      <property name="x">616</property>
+	      <property name="y">216</property>
 	    </packing>
 	  </child>
 	</widget>
@@ -16002,6 +16047,32 @@ Tapis de sol
 	  </child>
 
 	  <child>
+	    <widget class="GtkLabel" id="label908">
+	      <property name="width_request">120</property>
+	      <property name="height_request">24</property>
+	      <property name="visible">True</property>
+	      <property name="label" translatable="yes">Nom du Coach </property>
+	      <property name="use_underline">False</property>
+	      <property name="use_markup">False</property>
+	      <property name="justify">GTK_JUSTIFY_LEFT</property>
+	      <property name="wrap">False</property>
+	      <property name="selectable">False</property>
+	      <property name="xalign">0.5</property>
+	      <property name="yalign">0.5</property>
+	      <property name="xpad">0</property>
+	      <property name="ypad">0</property>
+	      <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
+	      <property name="width_chars">-1</property>
+	      <property name="single_line_mode">False</property>
+	      <property name="angle">0</property>
+	    </widget>
+	    <packing>
+	      <property name="x">112</property>
+	      <property name="y">256</property>
+	    </packing>
+	  </child>
+
+	  <child>
 	    <widget class="GtkButton" id="button34">
 	      <property name="width_request">112</property>
 	      <property name="height_request">32</property>
@@ -16013,8 +16084,28 @@ Tapis de sol
 	      <property name="focus_on_click">True</property>
 	    </widget>
 	    <packing>
-	      <property name="x">432</property>
-	      <property name="y">264</property>
+	      <property name="x">560</property>
+	      <property name="y">256</property>
+	    </packing>
+	  </child>
+
+	  <child>
+	    <widget class="GtkEntry" id="entry387">
+	      <property name="width_request">160</property>
+	      <property name="height_request">27</property>
+	      <property name="visible">True</property>
+	      <property name="can_focus">True</property>
+	      <property name="editable">True</property>
+	      <property name="visibility">True</property>
+	      <property name="max_length">0</property>
+	      <property name="text" translatable="yes"></property>
+	      <property name="has_frame">True</property>
+	      <property name="invisible_char">•</property>
+	      <property name="activates_default">False</property>
+	    </widget>
+	    <packing>
+	      <property name="x">328</property>
+	      <property name="y">256</property>
 	    </packing>
 	  </child>
 	</widget>
@@ -16052,22 +16143,201 @@ Tapis de sol
 	  <property name="visible">True</property>
 
 	  <child>
-	    <widget class="GtkTreeView" id="treeview8">
-	      <property name="width_request">436</property>
-	      <property name="height_request">288</property>
+	    <widget class="GtkEntry" id="entry277">
+	      <property name="width_request">160</property>
+	      <property name="height_request">27</property>
 	      <property name="visible">True</property>
 	      <property name="can_focus">True</property>
-	      <property name="headers_visible">True</property>
-	      <property name="rules_hint">False</property>
-	      <property name="reorderable">False</property>
-	      <property name="enable_search">True</property>
-	      <property name="fixed_height_mode">False</property>
-	      <property name="hover_selection">False</property>
-	      <property name="hover_expand">False</property>
+	      <property name="editable">True</property>
+	      <property name="visibility">True</property>
+	      <property name="max_length">0</property>
+	      <property name="text" translatable="yes"></property>
+	      <property name="has_frame">True</property>
+	      <property name="invisible_char">•</property>
+	      <property name="activates_default">False</property>
 	    </widget>
 	    <packing>
-	      <property name="x">88</property>
-	      <property name="y">72</property>
+	      <property name="x">696</property>
+	      <property name="y">256</property>
+	    </packing>
+	  </child>
+
+	  <child>
+	    <widget class="GtkCList" id="clist4">
+	      <property name="width_request">744</property>
+	      <property name="height_request">208</property>
+	      <property name="visible">True</property>
+	      <property name="can_focus">True</property>
+	      <property name="n_columns">8</property>
+	      <property name="column_widths">80,80,80,129,130,80,113,5</property>
+	      <property name="selection_mode">GTK_SELECTION_SINGLE</property>
+	      <property name="show_titles">True</property>
+	      <property name="shadow_type">GTK_SHADOW_IN</property>
+
+	      <child>
+		<widget class="GtkLabel" id="label916">
+		  <property name="visible">True</property>
+		  <property name="label" translatable="yes">ID</property>
+		  <property name="use_underline">False</property>
+		  <property name="use_markup">False</property>
+		  <property name="justify">GTK_JUSTIFY_LEFT</property>
+		  <property name="wrap">False</property>
+		  <property name="selectable">False</property>
+		  <property name="xalign">0.5</property>
+		  <property name="yalign">0.5</property>
+		  <property name="xpad">0</property>
+		  <property name="ypad">0</property>
+		  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
+		  <property name="width_chars">-1</property>
+		  <property name="single_line_mode">False</property>
+		  <property name="angle">0</property>
+		</widget>
+	      </child>
+
+	      <child>
+		<widget class="GtkLabel" id="label917">
+		  <property name="visible">True</property>
+		  <property name="label" translatable="yes">Nom</property>
+		  <property name="use_underline">False</property>
+		  <property name="use_markup">False</property>
+		  <property name="justify">GTK_JUSTIFY_LEFT</property>
+		  <property name="wrap">False</property>
+		  <property name="selectable">False</property>
+		  <property name="xalign">0.5</property>
+		  <property name="yalign">0.5</property>
+		  <property name="xpad">0</property>
+		  <property name="ypad">0</property>
+		  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
+		  <property name="width_chars">-1</property>
+		  <property name="single_line_mode">False</property>
+		  <property name="angle">0</property>
+		</widget>
+	      </child>
+
+	      <child>
+		<widget class="GtkLabel" id="label918">
+		  <property name="visible">True</property>
+		  <property name="label" translatable="yes">Prénom</property>
+		  <property name="use_underline">False</property>
+		  <property name="use_markup">False</property>
+		  <property name="justify">GTK_JUSTIFY_LEFT</property>
+		  <property name="wrap">False</property>
+		  <property name="selectable">False</property>
+		  <property name="xalign">0.5</property>
+		  <property name="yalign">0.5</property>
+		  <property name="xpad">0</property>
+		  <property name="ypad">0</property>
+		  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
+		  <property name="width_chars">-1</property>
+		  <property name="single_line_mode">False</property>
+		  <property name="angle">0</property>
+		</widget>
+	      </child>
+
+	      <child>
+		<widget class="GtkLabel" id="label919">
+		  <property name="visible">True</property>
+		  <property name="label" translatable="yes">Date de la séance</property>
+		  <property name="use_underline">False</property>
+		  <property name="use_markup">False</property>
+		  <property name="justify">GTK_JUSTIFY_LEFT</property>
+		  <property name="wrap">False</property>
+		  <property name="selectable">False</property>
+		  <property name="xalign">0.5</property>
+		  <property name="yalign">0.5</property>
+		  <property name="xpad">0</property>
+		  <property name="ypad">0</property>
+		  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
+		  <property name="width_chars">-1</property>
+		  <property name="single_line_mode">False</property>
+		  <property name="angle">0</property>
+		</widget>
+	      </child>
+
+	      <child>
+		<widget class="GtkLabel" id="label920">
+		  <property name="visible">True</property>
+		  <property name="label" translatable="yes">Heure de la séance</property>
+		  <property name="use_underline">False</property>
+		  <property name="use_markup">False</property>
+		  <property name="justify">GTK_JUSTIFY_LEFT</property>
+		  <property name="wrap">False</property>
+		  <property name="selectable">False</property>
+		  <property name="xalign">0.5</property>
+		  <property name="yalign">0.5</property>
+		  <property name="xpad">0</property>
+		  <property name="ypad">0</property>
+		  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
+		  <property name="width_chars">-1</property>
+		  <property name="single_line_mode">False</property>
+		  <property name="angle">0</property>
+		</widget>
+	      </child>
+
+	      <child>
+		<widget class="GtkLabel" id="label921">
+		  <property name="visible">True</property>
+		  <property name="label" translatable="yes">activité</property>
+		  <property name="use_underline">False</property>
+		  <property name="use_markup">False</property>
+		  <property name="justify">GTK_JUSTIFY_LEFT</property>
+		  <property name="wrap">False</property>
+		  <property name="selectable">False</property>
+		  <property name="xalign">0.5</property>
+		  <property name="yalign">0.5</property>
+		  <property name="xpad">0</property>
+		  <property name="ypad">0</property>
+		  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
+		  <property name="width_chars">-1</property>
+		  <property name="single_line_mode">False</property>
+		  <property name="angle">0</property>
+		</widget>
+	      </child>
+
+	      <child>
+		<widget class="GtkLabel" id="label922">
+		  <property name="visible">True</property>
+		  <property name="label" translatable="yes">Disponibilité</property>
+		  <property name="use_underline">False</property>
+		  <property name="use_markup">False</property>
+		  <property name="justify">GTK_JUSTIFY_LEFT</property>
+		  <property name="wrap">False</property>
+		  <property name="selectable">False</property>
+		  <property name="xalign">0.5</property>
+		  <property name="yalign">0.5</property>
+		  <property name="xpad">0</property>
+		  <property name="ypad">0</property>
+		  <property name="ellipsize">PANGO_ELLIPSIZE_NONE</property>
+		  <property name="width_chars">-1</property>
+		  <property name="single_line_mode">False</property>
+		  <property name="angle">0</property>
+		</widget>
+	      </child>
+
+	      <child>
+		<placeholder/>
+	      </child>
+	    </widget>
+	    <packing>
+	      <property name="x">8</property>
+	      <property name="y">40</property>
+	    </packing>
+	  </child>
+
+	  <child>
+	    <widget class="GtkButton" id="button112">
+	      <property name="width_request">82</property>
+	      <property name="height_request">29</property>
+	      <property name="visible">True</property>
+	      <property name="can_focus">True</property>
+	      <property name="label" translatable="yes">Afficher</property>
+	      <property name="use_underline">True</property>
+	      <property name="relief">GTK_RELIEF_NORMAL</property>
+	      <property name="focus_on_click">True</property>
+	    </widget>
+	    <packing>
+	      <property name="x">768</property>
+	      <property name="y">112</property>
 	    </packing>
 	  </child>
 
@@ -16076,7 +16346,7 @@ Tapis de sol
 	      <property name="width_request">112</property>
 	      <property name="height_request">16</property>
 	      <property name="visible">True</property>
-	      <property name="label" translatable="yes">Identifiant :</property>
+	      <property name="label" translatable="yes">ID Cours :</property>
 	      <property name="use_underline">False</property>
 	      <property name="use_markup">False</property>
 	      <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -16092,28 +16362,8 @@ Tapis de sol
 	      <property name="angle">0</property>
 	    </widget>
 	    <packing>
-	      <property name="x">560</property>
-	      <property name="y">184</property>
-	    </packing>
-	  </child>
-
-	  <child>
-	    <widget class="GtkEntry" id="entry277">
-	      <property name="width_request">160</property>
-	      <property name="height_request">27</property>
-	      <property name="visible">True</property>
-	      <property name="can_focus">True</property>
-	      <property name="editable">True</property>
-	      <property name="visibility">True</property>
-	      <property name="max_length">0</property>
-	      <property name="text" translatable="yes"></property>
-	      <property name="has_frame">True</property>
-	      <property name="invisible_char">•</property>
-	      <property name="activates_default">False</property>
-	    </widget>
-	    <packing>
-	      <property name="x">672</property>
-	      <property name="y">176</property>
+	      <property name="x">576</property>
+	      <property name="y">264</property>
 	    </packing>
 	  </child>
 
@@ -16129,8 +16379,8 @@ Tapis de sol
 	      <property name="focus_on_click">True</property>
 	    </widget>
 	    <packing>
-	      <property name="x">640</property>
-	      <property name="y">224</property>
+	      <property name="x">704</property>
+	      <property name="y">304</property>
 	    </packing>
 	  </child>
 	</widget>
