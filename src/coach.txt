@@ -1,0 +1,2 @@
+Objectifs: Perte  | Type: Salle  | Dispo: Matin  | Sexe: Femme | Specialites: Kick 
+Objectifs: Remise  | Type: Domicile  | Dispo: Midi  | Sexe: Femme | Specialites: Danse 

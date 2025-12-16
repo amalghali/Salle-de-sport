@@ -1,0 +1,8 @@
+Nom;Prenom;NumTelephone;Email;Specialite;NiveauExperience
+Hamdi;Amine;22112233;amine.hamdi@esprit.tn;Natation;Expert
+Helmi;Sami;99887766;sami.helmi@esprit.tn;Natation;Débutant
+Saadi;Ines;55443322;ines.saadi@esprit.tn;Danse;55443322;Expert
+Selmi;Yassine;44332211;yassine.selmi@esprit.tn;CrossFit;Intermediaire
+Tmimi;Abdelkader;90222415;abdelkader.tmimi@esprit.tn;CrossFit;Expert
+Tmetem;Sahar;98022415;sahar.tmetem@esprit.tn;Kick_Boxing;Expert
+Hadhri;Ahmed;23222985;ahmed.hadhri@esprit.tn;Kick_Boxing;Débutant
